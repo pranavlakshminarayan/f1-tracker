@@ -13,45 +13,45 @@ Yas Marina Circuit · Abu Dhabi, UAE
 | Qualifying | Sat 05 Dec · 22:00 |
 | Race | Sun 06 Dec · 21:00 |
 
-## 🏆 Last race: Las Vegas Grand Prix (Round 21)
+## 🏆 Last race: Qatar Grand Prix (Round 22)
 | Pos | Driver | Team | Time / Status | Pts |
 | --- | --- | --- | --- | --- |
-| 🥇 1 | VER | Red Bull | 1:27:39.624 | 25 |
-| 🥈 2 | NOR | McLaren | +0.639 | 18 |
-| 🥉 3 | PIA | McLaren | +1.529 | 15 |
-| 4 | ANT | Mercedes | +2.574 | 12 |
-| 5 | GAS | Alpine F1 Team | +2.927 | 10 |
-| 6 | COL | Alpine F1 Team | +7.955 | 8 |
-| 7 | HAM | Ferrari | +12.795 | 6 |
-| 8 | SAI | Williams | +12.938 | 4 |
-| 9 | RUS | Mercedes | +13.192 | 2 |
-| 10 | LEC | Ferrari | +17.554 | 1 |
+| 🥇 1 | ANT | Mercedes | 1:23:58.209 | 25 |
+| 🥈 2 | RUS | Mercedes | +31.476 | 18 |
+| 🥉 3 | PIA | McLaren | +33.017 | 15 |
+| 4 | VER | Red Bull | +34.254 | 12 |
+| 5 | NOR | McLaren | +39.131 | 10 |
+| 6 | HAM | Ferrari | +57.518 | 8 |
+| 7 | LEC | Ferrari | +58.001 | 6 |
+| 8 | HAD | Red Bull | +59.323 | 4 |
+| 9 | LAW | RB F1 Team | +22.479 | 2 |
+| 10 | BOR | Audi | +27.015 | 1 |
 
-## 👤 Driver standings (after Round 21)
+## 👤 Driver standings (after Round 22)
 | Pos | Driver | Team | Wins | Pts |
 | --- | --- | --- | --- | --- |
-| 🥇 1 | ANT | Mercedes | 9 | 402 |
-| 🥈 2 | VER | Red Bull | 4 | 304 |
-| 🥉 3 | HAM | Ferrari | 1 | 267 |
-| 4 | RUS | Mercedes | 3 | 264 |
-| 5 | NOR | McLaren | 3 | 264 |
-| 6 | LEC | Ferrari | 1 | 250 |
-| 7 | PIA | McLaren | 0 | 167 |
-| 8 | HAD | Red Bull | 0 | 122 |
-| 9 | LAW | RB F1 Team | 0 | 89 |
+| 🥇 1 | ANT | Mercedes | 10 | 427 |
+| 🥈 2 | VER | Red Bull | 4 | 316 |
+| 🥉 3 | RUS | Mercedes | 3 | 282 |
+| 4 | HAM | Ferrari | 1 | 275 |
+| 5 | NOR | McLaren | 3 | 274 |
+| 6 | LEC | Ferrari | 1 | 256 |
+| 7 | PIA | McLaren | 0 | 182 |
+| 8 | HAD | Red Bull | 0 | 126 |
+| 9 | LAW | RB F1 Team | 0 | 91 |
 | 10 | GAS | Alpine F1 Team | 0 | 52 |
 
-## 🏎️ Constructor standings (after Round 21)
+## 🏎️ Constructor standings (after Round 22)
 | Pos | Team | Wins | Pts |
 | --- | --- | --- | --- |
-| 🥇 1 | Mercedes | 12 | 666 |
-| 🥈 2 | Ferrari | 2 | 517 |
-| 🥉 3 | Red Bull | 4 | 440 |
-| 4 | McLaren | 3 | 431 |
-| 5 | RB F1 Team | 0 | 114 |
+| 🥇 1 | Mercedes | 13 | 709 |
+| 🥈 2 | Ferrari | 2 | 531 |
+| 🥉 3 | Red Bull | 4 | 456 |
+| 4 | McLaren | 3 | 456 |
+| 5 | RB F1 Team | 0 | 116 |
 | 6 | Alpine F1 Team | 0 | 87 |
 | 7 | Haas F1 Team | 0 | 31 |
-| 8 | Audi | 0 | 28 |
+| 8 | Audi | 0 | 29 |
 | 9 | Williams | 0 | 16 |
 | 10 | Aston Martin | 0 | 7 |
 | 11 | Cadillac F1 Team | 0 | 0 |
