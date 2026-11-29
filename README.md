@@ -2,16 +2,16 @@
 <p align="center"><b>Race schedule · results · standings · news</b><br>Updates itself after every Grand Prix and sends it to Telegram.</p>
 <p align="center"><a href="https://pranavlakshminarayan.github.io/f1-tracker/"><b>Schedule</b></a> · <a href="https://pranavlakshminarayan.github.io/f1-tracker/standings.html"><b>Standings</b></a> · <a href="https://pranavlakshminarayan.github.io/f1-tracker/news.html"><b>News</b></a></p>
 
-## 🔴 Next race: Qatar Grand Prix (Round 22)
-Lusail International Circuit · Lusail, Qatar
+## 🔴 Next race: Abu Dhabi Grand Prix (Round 23)
+Yas Marina Circuit · Abu Dhabi, UAE
 
 | Session | Time (Singapore) |
 | --- | --- |
-| FP1 | Fri 27 Nov · 21:30 |
-| FP2 | Sat 28 Nov · 01:00 |
-| FP3 | Sat 28 Nov · 22:30 |
-| Qualifying | Sun 29 Nov · 02:00 |
-| Race | Mon 30 Nov · 00:00 |
+| FP1 | Fri 04 Dec · 17:30 |
+| FP2 | Fri 04 Dec · 21:00 |
+| FP3 | Sat 05 Dec · 18:30 |
+| Qualifying | Sat 05 Dec · 22:00 |
+| Race | Sun 06 Dec · 21:00 |
 
 ## 🏆 Last race: Las Vegas Grand Prix (Round 21)
 | Pos | Driver | Team | Time / Status | Pts |
@@ -57,7 +57,7 @@ Lusail International Circuit · Lusail, Qatar
 | 11 | Cadillac F1 Team | 0 | 0 |
 
 ## 📅 Season progress
-21 of 23 races complete.
+22 of 23 races complete.
 
 ## ⚙️ How it works
 - **Telegram bot** posts the results, standings and next-race block after each race, and live positions during the race.
