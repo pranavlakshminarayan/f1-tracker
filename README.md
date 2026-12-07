@@ -8,8 +8,8 @@
 | 🥇 1 | VER | Red Bull | 1:27:36.635 | 25 |
 | 🥈 2 | PIA | McLaren | +1.672 | 18 |
 | 🥉 3 | ANT | Mercedes | +2.315 | 15 |
-| 4 | NOR | McLaren | +8.790 | 12 |
-| 5 | RUS | Mercedes | +9.533 | 10 |
+| 4 | RUS | Mercedes | +9.533 | 12 |
+| 5 | NOR | McLaren | +13.790 | 10 |
 | 6 | HAM | Ferrari | +15.802 | 8 |
 | 7 | LEC | Ferrari | +17.050 | 6 |
 | 8 | HAD | Red Bull | +23.772 | 4 |
