@@ -21,8 +21,8 @@
 | --- | --- | --- | --- | --- |
 | 🥇 1 | ANT | Mercedes | 10 | 442 |
 | 🥈 2 | VER | Red Bull | 5 | 341 |
-| 🥉 3 | RUS | Mercedes | 3 | 292 |
-| 4 | NOR | McLaren | 3 | 286 |
+| 🥉 3 | RUS | Mercedes | 3 | 294 |
+| 4 | NOR | McLaren | 3 | 284 |
 | 5 | HAM | Ferrari | 1 | 283 |
 | 6 | LEC | Ferrari | 1 | 262 |
 | 7 | PIA | McLaren | 0 | 200 |
@@ -33,10 +33,10 @@
 ## 🏎️ Constructor standings (after Round 23)
 | Pos | Team | Wins | Pts |
 | --- | --- | --- | --- |
-| 🥇 1 | Mercedes | 13 | 734 |
+| 🥇 1 | Mercedes | 13 | 736 |
 | 🥈 2 | Ferrari | 2 | 545 |
-| 🥉 3 | McLaren | 3 | 486 |
-| 4 | Red Bull | 5 | 485 |
+| 🥉 3 | Red Bull | 5 | 485 |
+| 4 | McLaren | 3 | 484 |
 | 5 | RB F1 Team | 0 | 116 |
 | 6 | Alpine F1 Team | 0 | 89 |
 | 7 | Haas F1 Team | 0 | 32 |
